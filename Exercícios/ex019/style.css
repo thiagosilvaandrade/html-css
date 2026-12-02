@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(184, 240, 221);
+    font-size: 16pix;
+}
+
+h1#principal{
+    color: rgb(255, 255, 255);
+    background-color: cadetblue;
+}
+
+h1{
+    text-align: center;
+}
+h2#secundario{
+    text-align: right;
+}
+.basico{
+    color: brown;
+    font-size: 40px;
+}
+.intermediario{
+    color: darkgreen;
+}
+.destaque{
+    background-color: chartreuse;
+}

@@ -1,0 +1,151 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@font-face {
+    font-family: 'titulo';
+    src: url(pacote-projeto-d010/fontes/idroid.otf) format(opentype);
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    background-color: #EBE5C5;
+}
+header{
+    background-image: linear-gradient(#2EA463, #196D3F, #063D1E);
+    padding: 10px;
+    color: white;
+    text-align: center;
+    margin: auto;
+}
+header > h1{
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    margin: 30px;
+    text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.479);
+}
+header > p{
+    font-size: 16px;
+    margin: 30px;
+    text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.479);
+}
+nav{
+    text-align: left;
+}
+nav > a{
+    text-decoration: none;
+    color: white;
+    margin: 8px;
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 5px;
+}
+nav >a:hover{
+    color: #063D1E;
+    background-color: #17d3789c;
+    
+}
+main{
+   background-color: white;
+   min-width: 300px;
+   max-width: 1000px;
+   margin: auto;
+   text-align: justify;
+   padding: 10px;
+   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.295);
+   margin-bottom: 20px;
+   border-radius: 0px 0px 10px 10px;
+}
+.link{
+    text-decoration: none;
+    background-color: #83E1AD;
+    color: #2D7050;
+    font-weight: bold;
+}
+.link:hover{
+    text-decoration: underline;
+    color: #3e976c;
+}
+.link::after{
+    content: "🔗";
+}
+.destaque{
+    color: #063d1ed3;
+    font-weight: bold;
+}
+.imagem img{
+    display: block;
+    margin: auto;
+    width: 100%
+}
+.pequena{
+    display: block;
+    margin: auto;
+}
+.video {
+    background-color: #063D1E;
+    margin: 0px -10px 30px -10px; 
+    padding: 20px;
+    padding-bottom: 56.5%;
+    position: relative;
+}
+div.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+section > p{
+    text-indent: 18px;
+}
+article > p{
+    text-indent: 18px;
+}
+
+section > h1{
+    font-family: titulo;
+    color: #2D7050;
+    font-size: 25px;
+}
+article > h2{
+    font-family: titulo;
+    font-size: 18px;
+    color: #2D7050;
+    background-image: linear-gradient(to right, #a5ebc977, white);
+}
+.extra{
+    background-color: #196D3F;
+    padding: 10px;
+    color: white;
+    border-radius: 5px 5px 0px 0px;
+    font-weight: bold;
+    margin: 10px;
+    margin-bottom: 0px;
+}
+.extra2{
+    background-color: #83E1AD;
+    margin: 10px;
+    border-radius: 0px 0px 5px 5px;
+    padding: 5px;
+    margin-top: 0px;
+}
+.extra2 > p{
+    text-indent: 18px;
+}
+.lista > ul{
+    columns: 2;
+    list-style-type: '\1F5F8\00A0';
+}
+footer{
+    background-color: #063D1E;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    padding: 2px;
+    margin: 0px;
+}
+footer > p{
+    margin: 0px;
+}

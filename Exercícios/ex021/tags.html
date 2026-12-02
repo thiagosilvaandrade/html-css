@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groupings Tags</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(144, 231, 144);
+            margin: 0px;
+        }
+        header{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+        nav{
+            background-color: rgb(105, 209, 174);
+            padding: 3px;
+        }
+        nav > a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin-right: 30px;
+        }
+        nav > a:hover{
+            text-decoration: underline;
+            
+        }
+        main{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+        }
+        section{
+            background-color: rgba(176, 238, 164, 0.534);
+        }
+        article > aside {
+            background-color: rgba(83, 177, 136, 0.534);
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 1px;
+            margin: 0px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu site</h1>
+            <nav>
+                <a href="#">Link</a>
+                <a href="#">Link</a>
+                <a href="#">Link</a>
+            </nav>
+    </header>
+    <main>
+        <section id="assuntos">
+            <h2>Assunto do dia</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab facere aliquid, perferendis aperiam debitis possimus temporibus cupiditate dolorum minima suscipit officiis itaque facilis mollitia incidunt architecto accusamus? Repudiandae, id aliquid.</p>
+        </section>
+        <section id="noticias">
+            <article>
+                <h2>Notícias do Brasil</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id deleniti perferendis, ab aliquid suscipit odit cumque tempore ut libero eveniet exercitationem nobis delectus, magnam culpa distinctio necessitatibus aliquam voluptatum eaque.</p>
+                <aside>
+                    <p>Artigo desenvolvido por Thiago o Bonito</p>
+                </aside>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por tico_andrade</p>
+    </footer>
+</body>
